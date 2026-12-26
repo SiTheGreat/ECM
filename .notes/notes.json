@@ -1,0 +1,86 @@
+General notes
+
+turns stuff into ECM stuff
+less config, more compat w other mods
+
+Chain
+1 anchor 1 day
+1 iron bar 1 day
++ iron ore
+
+Glass
+1 glass shards 1 day
+5 broken glasses 1 day
+1 obsidian 1 day
+1 quartz 1 day
+1 fire quartz 1 day
++ ES and VMV glass
+
+Glue
+100 sap 2 days
+20 bone fragments 2 days
+
+Paper
+1 dwarf scroll 2 hours
+1 wood 1 day
+1 soggy newspaper 0.5 day (multiple)
+
+Rope
+10 jelly 5 days
+50 hay 5 days
+10 string 2.5 days (would need to change to crafting)
+
+String (crafting)
+50 fiber 2 days
+10 moss 2 days
+1 rope 2 days (multiple)
+
+Thread (crafting)
+1 ornate fan 2 days
+1 duck feather 1 day
++ other mod feathers
+
+Leather
+1 ancient drum 4 days
+10 bug meat 4 days
++ bug steak
++ bat wings
+
+Microcontroller (sewing)
+1 dwarf gadget 3 days
+
+Duct Tape (sewing)
+
+Fiberglass (crafting)
+
+Tape (crafting)
+
+Current
+Chain: place 1 Anchor into a recycling machine for 1 day
+Chain: place 1 Iron Bar into a loom for 2 days
+Glass: place 1 Glass Shards into a recycling machine for 1 day
+Glass: place 5 Broken Glasses and 1 Coal into a furnace for 1 day
+Glass: place 1 Obsidian and 1 Coal into a furnace for 1 day
+Glass Shards: place 1 Quartz or 1 Fire Quartz into a Bone Mill for 1 day
+Glue: place 100 Sap and 1 Coal into a furnace for 2 days
+Glue: place 20 Bone Fragments and 1 Coal into a furnace for 2 days
+Paper: place any 1 Dwarf Scroll into a recycling machine for 2 hours
+Paper place 1 Wood into a bone mill for 1 day
+Paper: place 1 Soggy Newspaper into a dehydrator for half a day; can make multiple papers
+Rope: place 10 of any Jelly (Sea, River, or Cave) into a loom for 5 days
+Rope: place 50 Hay into a loom for 5 days
+Rope: place 10 String into a loom for 2.5 days
+String: place 50 Fiber into a loom for 2 days
+String: place 10 Moss into a loom for 2 days
+String: place 1 Rope into a recycling machine for 2 days; makes multiple strings
+String: use the Crafting Menu to craft from 5 Thread
+Thread: place 1 Ornate Fan into a recycling machine for 2 days
+Thread: place 1 Duck Feather into a recycling machine for 1 day
+Thread: use the Crafting Menu to craft from 1 String; makes multiple threads
+Leather: place 1 Ancient Drum into a recycling machine for 4 days
+Leather: place 10 Bug Meat into a dehydrator for 4 days
+Microcontroller: place 1 Dwarf Gadget into a recycling machine for 3 days
+Microcontroller: place 1 Battery and 1 Refined Quartz into the Sewing Machine (Battery goes in the Cloth slot)
+Fiberglass: use the Crafting Menu to craft from 1 Fiber, 1 Glass, and 1 Glue
+Tape: use the Crafting Menu to craft from 1 Paper and 1 Glue
+Duct Tape: place 1 Tape and 1 Duck Feather into the Sewing Machine (Tape goes in the Cloth slot)

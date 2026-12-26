@@ -185,6 +185,7 @@
 					"Price": 250,
 					"Texture": "Mods/{{ModId}}/Objects",
 					"SpriteIndex": 0,
+					"ExcludeFromShippingCollection": true,
 					"ContextTags": [
 						"item_chain",
 					],
@@ -205,6 +206,7 @@
 					"Price": 350,
 					"Texture": "Mods/{{ModId}}/Objects",
 					"SpriteIndex": 1,
+					"ExcludeFromShippingCollection": true,
 					"ContextTags": [
 						"item_glass",
 					],
@@ -225,6 +227,7 @@
 					"Price": 1500,
 					"Texture": "Mods/{{ModId}}/Objects",
 					"SpriteIndex": 2,
+					"ExcludeFromShippingCollection": true,
 					"ContextTags": [
 						"item_glue",
 					],
@@ -245,6 +248,7 @@
 					"Price": 5,
 					"Texture": "Mods/{{ModId}}/Objects",
 					"SpriteIndex": 3,
+					"ExcludeFromShippingCollection": true,
 					"ContextTags": [
 						"item_paper",
 					],
@@ -265,6 +269,7 @@
 					"Price": 20,
 					"Texture": "Mods/{{ModId}}/Tape",
 					"SpriteIndex": 0,
+					"ExcludeFromShippingCollection": true,
 					"ContextTags": [
 						"item_tape",
 					],
@@ -285,6 +290,7 @@
 					"Price": 700,
 					"Texture": "Mods/{{ModId}}/Objects",
 					"SpriteIndex": 6,
+					"ExcludeFromShippingCollection": true,
 					"ContextTags": [
 						"item_thread",
 					],
@@ -305,6 +311,7 @@
 					"Price": 150,
 					"Texture": "Mods/{{ModId}}/Objects",
 					"SpriteIndex": 5,
+					"ExcludeFromShippingCollection": true,
 					"ContextTags": [
 						"item_string",
 					],
@@ -325,6 +332,7 @@
 					"Price": 3300,
 					"Texture": "Mods/{{ModId}}/Objects",
 					"SpriteIndex": 4,
+					"ExcludeFromShippingCollection": true,
 					"ContextTags": [
 						"item_rope",
 					],
@@ -345,6 +353,7 @@
 					"Price": 700,
 					"Texture": "Mods/{{ModId}}/Objects",
 					"SpriteIndex": 7,
+					"ExcludeFromShippingCollection": true,
 					"ContextTags": [
 						"item_leather",
 					],
@@ -365,6 +374,7 @@
 					"Price": 600,
 					"Texture": "Mods/{{ModId}}/Tape",
 					"SpriteIndex": 1,
+					"ExcludeFromShippingCollection": true,
 					"ContextTags": [
 						"item_ducttape",
 					],
@@ -385,6 +395,7 @@
 					"Price": 2000,
 					"Texture": "Mods/{{ModId}}/Objects",
 					"SpriteIndex": 8,
+					"ExcludeFromShippingCollection": true,
 					"ContextTags": [
 						"item_fiberglass",
 					],
@@ -405,6 +416,7 @@
 					"Price": 5000,
 					"Texture": "Mods/{{ModId}}/MC",
 					"SpriteIndex": 0,
+					"ExcludeFromShippingCollection": true,
 					"ContextTags": [
 						"item_mc",
 						"item_microcontroller",
